@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NiniFlix - Catálogo</title>
+    <link rel="stylesheet" href="catalogo.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+            <div class="navbar-left">
+                <a href="#" class="logo-texto">NiniFlix</a>
+    
+                    <nav aria-label="Navegação principal">
+                    <ul class="nav-links">
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="#">Séries</a></li>
+                    <li><a href="#">Filmes</a></li>
+                    <li><a href="#">Jogos</a></li>
+                    <li><a href="#">Bombando</a></li>
+                    <li><a href="#">Minha lista</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="navbar-right">
+            <button class="search-btn" aria-label="Buscar"><i class="fas fa-search icon"></i></button>
+            <span class="user-greeting" id="greeting">Lucas</span>
+            
+            <div class="nav-notification" role="button" aria-label="Notificações">
+                <i class="fas fa-bell icon"></i>
+                <span class="notification-badge">42</span>
+            </div>
+            
+            <a href="../index.html" class="profile-menu" aria-label="Menu do perfil">
+                <img class="profile-icon" src="/assets/perfil-2.jpg" alt="Foto do Perfil">
+                <i class="fas fa-caret-down icon"></i>
+            </a>
+        </div>
+    </header>
+
+    <section class="hero" aria-label="Destaque">
+        <div class="hero-content">
+            <h1 class="hero-title">Neon Genesis Evangelion</h1>
+            <p class="hero-synopsis">Uma história de ação e ficção científica sobre um grupo de jovens que pilotam mechas para lutar contra criaturas misteriosas.</p>
+            <div class="banner-botoes">
+                <button class="botao-assistir"><i class="fas fa-play"></i> Assistir</button>
+                <button class="botao-info"><i class="fas fa-info-circle"></i> Mais Informações</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="sliders-container secao-listas" id="main-content">
+        
+        <section class="carousel-section">
+            <h2 class="section-title">Continuar assistindo</h2>
+            <div class="fileira-filmes">
+                <img src="/assets/imagens/anime-6.jpg" alt="Viland Sagia"data-genre="acao"loading="lazy">
+                <img src="/assets/imagens/filme-20.jpg" alt="O Castelo Animado" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-10.jpg" alt="Soul Eater" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-24.jpg" alt="Dr. Stone" data-genre="suspense" loading="lazy">
+                <img src="/assets/imagens/anime-25.jpg" alt="Classroom of the Elite " data-genre="anime" loading="lazy">
+                <img src="/assets/imagens/anime-37.jpg" alt="boruto naruto next generations" data-genre="superheroi" loading="lazy">
+            </div>
+        </section>
+        
+        <section class="carousel-section">
+            <h2 class="section-title">Principais escolhas do dia para você</h2>
+            <div class="fileira-filmes">
+                <img src="/assets/imagens/anime-8.jpg" alt="A viagem de Chihiro" loading="lazy">
+                <img src="/assets/imagens/filme23.jpg" alt="Sonny boy" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-15.jpg" alt="Fire Force" data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-14.jpeg" alt="My hero academia" data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-5.jpg" alt="Akira" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-18.jpg" alt="Black Clovers" data-genre="suspense" loading="lazy">
+                <img src="/assets/imagens/anime-26.jpg" alt="Re Zero" data-genre="suspense" loading="lazy">
+                <img src="/assets/imagens/anime-34.jpg" alt="sword art online" data-genre="ficcao" loading="lazy">
+                <img src="/assets/imagens/anime-30.jpg" alt="Bleach" data-genre="superheroi" loading="lazy">
+                <img src="/assets/imagens/anime-39.jpg" alt="one punch man" data-genre="superheroi" loading="lazy">
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2 class="section-title">Minha lista</h2>
+            <div class="fileira-filmes">
+                <img src="/assets/imagens/anime-9.jpg" alt="Tokyo magnitude 8.0" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-7.jpg" alt="MushiShi" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-11.jpg" alt="DEDEDEDE" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-6.jpg" alt="Viland Saga" loading="lazy">
+                <img src="/assets/imagens/anime-16.jpg" alt="Atack on titan"  data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-4.jpg" alt="Porco Rosso" loading="lazy">
+                <img src="/assets/imagens/anime-28.jpg" alt="Horimiya" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-33.jpg" alt="jojo's bizarre adventure" data-genre="ficcao" loading="lazy">
+                <img src="/assets/imagens/anime-38.jpg" alt="cowboy bebop" data-genre="superheroi" loading="lazy">
+                <img src="/assets/imagens/anime-41.jpg" alt="star blazers" data-genre="superheroi" loading="lazy">
+                <img src="/assets/imagens/anime-42.jpg" alt="megalobox" data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-43.jpg" alt="sorcerous stabber orphen" data-genre="aventura" loading="lazy">
+                
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2 class="section-title">Recomendações do dia</h2>
+            <div class="fileira-filmes">
+                <img src="/assets/imagens/anime-2.jpg" alt="Violet Evergarden" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-3.jpg" alt="Nausicaä do Vale do Vento" data-genre="drama" loading="lazy">
+                <img src="/assets/imagens/anime-29.jpg" alt="Mob psycho 100" data-genre="suspense" loading="lazy">
+                <img src="/assets/imagens/anime-17.jpg" alt="Solo leveling" data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-20.jpg" alt="Chainsaw Man" data-genre="acao" loading="lazy">
+                <img src="/assets/imagens/anime-35.jpeg" alt="wind breaker" data-genre="ficcao" loading="lazy">
+                <img src="/assets/imagens/anime-40.jpg" alt="trigun" data-genre="aventura" loading="lazy">
+                <img src="/assets/imagens/anime-44.jpg" alt="fullmetal alchemist" data-genre="aventura" loading="lazy">
+                
+            </div>
+        </section>
+
+    </main>
+        
+    <footer class="main-footer">
+        <div class="footer-content">
+            <ul class="footer-links">
+                <li><a href="#">Perguntas frequentes</a></li>
+                <li><a href="#">Centro de ajuda</a></li>
+                <li><a href="#">Conta</a></li>
+                <li><a href="#">Privacidade</a></li>
+                <li><a href="#">Termos de Uso</a></li>
+            </ul>
+            <p class="footer-copyright">&copy; 2026 Netflix - Clone de Portfólio.</p>
+        </div>
+    </footer>
+
+    <script src="catalogo.js"></script>
+</body>
+</html>

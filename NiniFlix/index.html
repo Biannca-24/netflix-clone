@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NiniFlix - Quem está assistindo?</title>
+    <meta name="description" content="Selecione seu perfil para entrar na NiniFlix.">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js" defer></script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <button id="theme-toggle" aria-label="Alternar tema escuro/claro" title="Alternar tema">
+            <span class="icon" aria-hidden="true">🌙</span>
+        </button>
+    </div>
+
+    <main class="profile-container">
+        <header class="profile-header">
+            <h1>Quem está assistindo?</h1>
+        </header>
+        
+        <nav aria-label="Seleção de perfis">
+            <ul class="profile-list">
+                <li class="profile-item">
+                    <a href="catalogo/catalogo.html" class="profile-link">
+                        <div class="avatar-wrapper">
+                            <img src="assets/perfil-1.jpg" alt="Perfil do Lucas" loading="lazy">
+                        </div>
+                        <span class="profile-name">Lucas</span>
+                    </a>
+                </li>
+                <li class="profile-item">
+                    <a href="catalogo/catalogo.html" class="profile-link">
+                        <div class="avatar-wrapper">
+                            <img src="assets/perfil-2.jpg" alt="Perfil da Débora" loading="lazy">
+                        </div>
+                        <span class="profile-name">Débora</span>
+                    </a>
+                </li>
+                <li class="profile-item">
+                    <a href="catalogo/catalogo.html" class="profile-link">
+                        <div class="avatar-wrapper">
+                            <img src="assets/perfil-3.jpg" alt="Perfil do Samuel" loading="lazy">
+                        </div>
+                        <span class="profile-name">Samuel</span>
+                    </a>
+                </li>
+                <li class="profile-item">
+                    <a href="catalogo/catalogo.html" class="profile-link">
+                        <div class="avatar-wrapper">
+                            <img src="assets/perfil-4.jpg" alt="Perfil do Miguel" loading="lazy">
+                        </div>
+                        <span class="profile-name">Miguel</span>
+                    </a>
+                </li>
+                <li class="profile-item add-profile">
+                    <a href="configuracoes/novo-perfil.html" class="profile-link">
+                        <div class="avatar-wrapper add-icon">
+                            <span aria-hidden="true">+</span>
+                        </div>
+                        <span class="profile-name">Adicionar Perfil</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="profile-actions">
+            <a href="#" class="manage-profiles-btn">Gerenciar Perfis</a>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+/* ==========================================================================
+   1. RESET & CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variáveis de Ambiente (Netflix Mood) */
+:root {
+    --bg-color: #141414;
+    --text-primary: #ffffff;
+    --text-secondary: #808080;
+    --text-hover: #ffffff;
+    --border-btn: #808080;
+    --border-btn-hover: #e5e5e5;
+    --profile-bg-add: #333333;
+    --profile-icon-add: #808080;
+}
+
+/* Variáveis para Tema Claro (Caso ativado) */
+.light {
+    --bg-color: #f3f3f3;
+    --text-primary: #141414;
+    --text-secondary: #666666;
+    --text-hover: #000000;
+    --border-btn: #666666;
+    --border-btn-hover: #141414;
+    --profile-bg-add: #e0e0e0;
+    --profile-icon-add: #666666;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
+}
+
+/* Barra superior utilitária */
+.top-bar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 4%;
+}
+
+#theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#theme-toggle:active {
+    transform: scale(0.9);
+}
+
+/* ==========================================================================
+   2. CONTAINER PRINCIPAL & CABEÇALHO
+   ========================================================================== */
+.profile-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.profile-header h1 {
+    font-size: 3.5vw;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+    color: var(--text-primary);
+}
+
+/* ==========================================================================
+   3. GRID DE PERFIS (LISTA)
+   ========================================================================== */
+.profile-list {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2vw;
+    list-style: none;
+    margin-bottom: 60px;
+}
+
+.profile-item {
+    width: 10vw;
+    min-width: 110px;
+    max-width: 160px;
+}
+
+.profile-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    outline: none;
+}
+
+/* Envoltório da imagem/avatar */
+.avatar-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Garante que seja sempre um quadrado perfeito */
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Customização para o perfil de "Adicionar Perfil (+)" */
+.add-icon {
+    background-color: var(--profile-bg-add);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid transparent;
+    transition: background-color 0.3s ease;
+}
+
+.add-icon span {
+    font-size: 5vw;
+    color: var(--profile-icon-add);
+    font-weight: 300;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+/* Nomes dos Perfis */
+.profile-name {
+    display: block;
+    font-size: 1.1vw;
+    color: var(--text-secondary);
+    line-height: 1.2;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+    transition: color 0.3s ease;
+}
+
+/* ==========================================================================
+   4. COMPORTAMENTO DE HOVER (EFEITOS)
+   ========================================================================== */
+/* Hover nos Perfis Normais */
+.profile-link:hover .avatar-wrapper img,
+.profile-link:focus .avatar-wrapper img {
+    border-color: var(--text-hover);
+    transform: scale(1.02);
+}
+
+/* Hover no Perfil de Adicionar */
+.profile-link:hover .add-icon,
+.profile-link:focus .add-icon {
+    background-color: var(--text-hover);
+}
+
+.profile-link:hover .add-icon span,
+.profile-link:focus .add-icon span {
+    color: var(--bg-color);
+}
+
+/* Mudança de cor do texto global no hover do card */
+.profile-link:hover .profile-name,
+.profile-link:focus .profile-name {
+    color: var(--text-hover);
+}
+
+/* ==========================================================================
+   5. BOTÃO DE GERENCIAR PERFIS
+   ========================================================================== */
+.profile-actions {
+    margin-top: 10px;
+}
+
+.manage-profiles-btn {
+    display: inline-block;
+    background: transparent;
+    border: 1px solid var(--border-btn);
+    color: var(--border-btn);
+    padding: 12px 35px;
+    font-size: 1.1vw;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 400;
+    transition: all 0.3s ease;
+}
+
+.manage-profiles-btn:hover,
+.manage-profiles-btn:focus {
+    border-color: var(--border-btn-hover);
+    color: var(--border-btn-hover);
+}
+
+/* ==========================================================================
+   6. RESPONSIVIDADE (MEDIA QUERIES)
+   ========================================================================== */
+
+/* Telas Médias / Tablets (Até 768px) */
+@media (max-width: 768px) {
+    .profile-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .profile-list {
+        gap: 20px;
+        max-width: 500px;
+    }
+
+    .profile-item {
+        width: 120px;
+    }
+
+    .profile-name {
+        font-size: 0.9rem;
+    }
+
+    .add-icon span {
+        font-size: 3.5rem;
+    }
+
+    .manage-profiles-btn {
+        font-size: 0.85rem;
+        padding: 10px 25px;
+    }
+}
+
+/* Telas Pequenas / Smartphones (Até 480px) */
+@media (max-width: 480px) {
+    .profile-header h1 {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+    }
+
+    .profile-list {
+        gap: 15px;
+        max-width: 300px; /* Força quebrar em grid 2x2 elegante */
+    }
+
+    .profile-item {
+        width: 100px;
+    }
+}
