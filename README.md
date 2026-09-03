@@ -1,5 +1,7 @@
 # 🎬 NiniFlix
 
+Projeto de estudo inspirado na interface da Netflix, desenvolvido para praticar desenvolvimento Front-end, responsividade e criação de interfaces web.
+
 Clone da interface do Netflix com identidade visual voltada pra animes, 
 desenvolvido para praticar layout, navegação entre páginas e organização 
 de conteúdo em catálogo.
@@ -28,4 +30,4 @@ de conteúdo em catálogo.
 - Navegação entre telas (seleção de perfil → catálogo)
 
 ---
-*Projeto de estudo, sem fins comerciais. Netflix® é marca registrada da Netflix, Inc.*
+Projeto não oficial, desenvolvido para fins educacionais e de portfólio.
